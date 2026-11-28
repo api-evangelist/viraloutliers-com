@@ -1,4 +1,4 @@
-# viraloutliers-com
+# Viral Outliers
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,116 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-viraloutliers-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://viraloutliers.com/
+Viral Outliers provides a platform that identifies statistically overperforming social media posts across TikTok, Instagram, and YouTube. Users can discover viral content, analyze why posts went viral, and generate content ideas for their own businesses. The service includes a REST API and MCP connector for AI agents to search outliers, pull transcripts, and crawl profiles on demand, enabling automated insights and content creation workflows.
+
+**Areas:** Company · Social Media · Analytics · Content Generation · API
+
+## Viral Outliers on APIs.io
+
+Everything profiled for Viral Outliers is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viraloutliers-com/](https://apis.io/providers/viraloutliers-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [Viral Outliers Alerts API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-alerts-api/) — The Alerts API from Viral Outliers — 1 operation(s) for alerts.
+- [Viral Outliers Categories API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-categories-api/) — The Categories API from Viral Outliers — 1 operation(s) for categories.
+- [Viral Outliers Crawls API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-crawls-api/) — The Crawls API from Viral Outliers — 1 operation(s) for crawls.
+- [Viral Outliers Credits API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-credits-api/) — The Credits API from Viral Outliers — 2 operation(s) for credits.
+- [Viral Outliers Feedback API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-feedback-api/) — The Feedback API from Viral Outliers — 1 operation(s) for feedback.
+- [Viral Outliers Jobs API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-jobs-api/) — The Jobs API from Viral Outliers — 1 operation(s) for jobs.
+- [Viral Outliers Posts API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-posts-api/) — The Posts API from Viral Outliers — 4 operation(s) for posts.
+- [Viral Outliers Pricing API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-pricing-api/) — The Pricing API from Viral Outliers — 1 operation(s) for pricing.
+- [Viral Outliers Profiles API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-profiles-api/) — The Profiles API from Viral Outliers — 3 operation(s) for profiles.
+- [Viral Outliers Projects API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-projects-api/) — The Projects API from Viral Outliers — 3 operation(s) for projects.
+- [Viral Outliers Remixes API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-remixes-api/) — The Remixes API from Viral Outliers — 2 operation(s) for remixes.
+- [Viral Outliers Search API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-search-api/) — The Search API from Viral Outliers — 2 operation(s) for search.
+- [Viral Outliers Tracking API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-tracking-api/) — The Tracking API from Viral Outliers — 2 operation(s) for tracking.
+- [Viral Outliers Transcriptions API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-transcriptions-api/) — The Transcriptions API from Viral Outliers — 1 operation(s) for transcriptions.
+- [Viral Outliers Trending API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-trending-api/) — The Trending API from Viral Outliers — 1 operation(s) for trending.
+- [Viral Outliers Trends API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-trends-api/) — The Trends API from Viral Outliers — 1 operation(s) for trends.
+- [Viral Outliers Visual Analysis API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-visual-analysis-api/) — The Visual Analysis API from Viral Outliers — 1 operation(s) for visual analysis.
+- [Viral Outliers Watchlists API](https://apis.io/apis/viraloutliers-com/viraloutliers-com-watchlists-api/) — The Watchlists API from Viral Outliers — 3 operation(s) for watchlists.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Viral Outliers Authentication](https://apis.io/security/viraloutliers-com/viraloutliers-com-authentication/)
+- [Viral Outliers Domain Security](https://apis.io/security/viraloutliers-com/viraloutliers-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Viral Outliers Plans Pricing](https://apis.io/plans/viraloutliers-com/viraloutliers-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://viraloutliers.com/)
+- [Getting started](https://viraloutliers.com/docs/getting-started)
+- [API reference](https://viraloutliers.com/docs)
+- [Pricing](https://viraloutliers.com/pricing)
+- [Blog](https://viraloutliers.com/blog)
+- [Terms of service](https://viraloutliers.com/terms-and-conditions)
+- [Privacy policy](https://viraloutliers.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 39.4** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 45.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 63.7 |
+
+**Agent readiness 36.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viraloutliers-com/](https://apis.io/providers/viraloutliers-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Viral Outliers: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/viraloutliers-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
